@@ -1,0 +1,9 @@
+{
+  "name": "Hola Familia",
+  "short_name": "Hola Familia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff7e8",
+  "theme_color": "#fff7e8",
+  "icons": []
+}

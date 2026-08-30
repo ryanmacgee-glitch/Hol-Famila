@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff7e8" />
+  <title>Hola Familia 🇪🇸</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Family Spanish</div>
+        <h1>Hola Familia 🇪🇸</h1>
+        <p class="sub">Tiny lessons. Useful Spanish. A little every day.</p>
+      </div>
+      <button id="resetBtn" class="ghost">Reset demo</button>
+    </header>
+
+    <section id="profilePicker" class="card">
+      <h2>Who’s learning today?</h2>
+      <div id="profiles" class="profile-grid"></div>
+      <div class="add-profile">
+        <input id="newProfileName" maxlength="18" placeholder="Add a family member" />
+        <button id="addProfileBtn">Add profile</button>
+      </div>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <div class="stats-row">
+        <div class="stat card"><span>⭐</span><strong id="points">0</strong><small>points</small></div>
+        <div class="stat card"><span>🔥</span><strong id="streak">1</strong><small>day streak</small></div>
+        <div class="stat card"><span>🏆</span><strong id="level">1</strong><small>level</small></div>
+      </div>
+
+      <section class="card welcome">
+        <div>
+          <div class="eyebrow">Today</div>
+          <h2 id="welcomeName">Hola!</h2>
+          <p id="lessonIntro">Start with a quick memory check, then learn four new phrases.</p>
+        </div>
+        <button id="switchProfile" class="ghost">Switch profile</button>
+      </section>
+
+      <section id="reviewCard" class="card">
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">Spaced repetition</div>
+            <h2>🔄 Quick review</h2>
+          </div>
+          <span class="pill">Old words first</span>
+        </div>
+        <div id="reviewArea"></div>
+      </section>
+
+      <section id="lessonCard" class="card hidden">
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">Lesson <span id="lessonNumber">1</span></div>
+            <h2 id="lessonTitle">Basic Greetings & Politeness</h2>
+          </div>
+          <span id="badgePill" class="pill">🎉 Greetings</span>
+        </div>
+
+        <div id="vocabGrid" class="vocab-grid"></div>
+
+        <div class="mini-note">
+          <strong>🧠 Tiny tip</strong>
+          <p id="grammarNote"></p>
+        </div>
+
+        <h3>🎮 Mini quiz</h3>
+        <div id="quizArea"></div>
+      </section>
+
+      <section id="wordBankCard" class="card">
+        <div class="section-title">
+          <div>
+            <div class="eyebrow">Your progress</div>
+            <h2>🏦 Word bank</h2>
+          </div>
+          <span id="wordCount" class="pill">0 words</span>
+        </div>
+        <div id="wordBank" class="word-bank"></div>
+      </section>
+    </section>
+  </main>
+
+  <template id="questionTemplate">
+    <div class="question">
+      <p class="question-text"></p>
+      <div class="answers"></div>
+      <div class="feedback"></div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
